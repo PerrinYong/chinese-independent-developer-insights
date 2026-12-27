@@ -71,6 +71,12 @@ The September 5, 2026 snapshot covers 2,905 projects and 1,736 developers. Dates
 
 Thanks to the maintainers and contributors of [1c7/chinese-independent-developer](https://github.com/1c7/chinese-independent-developer), our primary source. CID Insights is an independent project with no official affiliation with the directory.
 
+## 关于维护者 · Maintainer
+
+CID Insights 由[石心（Perrin Yong）](https://perrinyong.com/profile/?utm_source=github&utm_medium=referral&utm_campaign=cid_insights&utm_content=readme_profile)独立开发和维护。我在博客里分享跨平台软件开发、开发者工具和 AI Agent 系统的实践。
+
+[石心的博客](https://perrinyong.com/?utm_source=github&utm_medium=referral&utm_campaign=cid_insights&utm_content=readme_blog) · [English blog](https://perrinyong.com/en/?utm_source=github&utm_medium=referral&utm_campaign=cid_insights&utm_content=readme_blog_en) · [GitHub @PerrinYong](https://github.com/PerrinYong)
+
 ---
 
 本仓库展示产品介绍、截图和精选分析，未开放生产代码或完整数据的使用许可。除第三方内容外，保留所有权利。
