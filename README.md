@@ -1,208 +1,78 @@
-# Chinese Independent Developer Insights
+# [中国独立开发者洞察](https://cidinsight.cn/)
 
-**看见项目，也看见项目背后的需求与趋势。**<br>
-**See the projects—and the needs, ideas, and trends behind them.**
+**[打开 CID Insights → cidinsight.cn](https://cidinsight.cn/)**
 
-[中文](#中文) · [English](#english)
+[项目库](https://cidinsight.cn/projects) · [数据与趋势](https://cidinsight.cn/analytics) · [分析报告](https://cidinsight.cn/reports) · [English](#english)
 
----
+**想做一款产品，先看看谁解决过类似的问题。** 在 CID Insights，你可以按用户、任务和技术查找中国独立开发者的作品，比较不同产品的做法，再从图表和报告里看这些做法有多常见、最近有什么变化。
 
-## 中文
+[![打开项目总览，查看主要领域、AI 在产品中的角色和项目状态](assets/screenshots/overview.png)](https://cidinsight.cn/)
 
-Chinese Independent Developer Insights（CID Insights，中国独立开发者洞察）是一个面向
-独立开发者的公开洞察产品。项目基于公开的中国独立开发者项目资料，通过结构化整理、研究型
-AI 分析、确定性统计和可视化，帮助用户理解：
+本文和截图使用 **2026 年 9 月 5 日**的名录快照，涵盖 **2,905 个项目、1,736 名开发者**。点击任一截图可打开对应页面，网站更新后数字可能变化。
 
-- 独立开发者正在解决哪些真实问题；
-- 产品服务谁，在什么场景下被使用；
-- 不同项目采用了哪些产品机制与技术选择；
-- 哪些需求、产品形态和技术方向正在发生变化；
-- 哪些真实案例值得继续研究和借鉴。
+## 同样做 PDF 工具，用户最在意哪一步？
 
-项目不预测“什么一定能成功”，也不把有限收录样本包装成完整市场结论。它希望减少产品调研
-成本，让独立开发者能够基于事实、案例和明确限制形成自己的判断。
+在[项目库搜索 PDF](https://cidinsight.cn/projects?q=PDF)，这份快照里有 108 个匹配结果。你可以按目标用户、任务、产品形态继续筛选，也可以导出筛选结果。先看两个都强调在浏览器里处理文件的工具。
 
-我们也希望让世界更清晰地看见中国技术创作者的能力、产品创造力与长期愿景：他们不仅在编写
-软件，也在从真实需求出发，独立完成问题发现、产品设计、技术实现和持续迭代。
+[![打开项目库的 PDF 搜索结果，按用户、任务和产品形态筛选](assets/screenshots/projects.png)](https://cidinsight.cn/projects?q=PDF)
 
-> 原始项目资料主要来自
-> [`1c7/chinese-independent-developer`](https://github.com/1c7/chinese-independent-developer)。
-> CID Insights 是独立分析项目，与上游项目不存在隶属、授权、官方合作或品牌从属关系。
+- **[CrossTool](https://cidinsight.cn/projects/project-972397c06a0d1fbe9201)** 让跨境卖家把商品图片合成 PDF，也能压缩商品视频。一次要处理几十份素材时，少一次上传能省下多少等待？
+- **[PdfCompare](https://cidinsight.cn/projects/project-57644837e205f70de35d)** 让审阅者把两版合同并排对照。文字标红能找出改过的金额，图像叠加还能看出印章移了位置。如果合同不能外传，文件在哪里处理就成了选用工具的前提。
 
-### 项目价值
+[![打开 PdfCompare 项目分析，查看使用场景、实现方式和公开来源](assets/screenshots/project-detail.png)](https://cidinsight.cn/projects/project-57644837e205f70de35d)
 
-上游项目回答“中国独立开发者做过哪些项目”，CID Insights 进一步回答：
+想找更多做法，可以换个筛选条件。打开[隐私保护 × 本地优先](https://cidinsight.cn/projects?capability=privacy_protection&delivery=local_first)，能看到 171 个符合这两个条件的项目。进入详情，看看哪些说法来自官网或代码，哪些属于分析推断。产品方对文件处理方式的描述无法替代独立安全审计。
 
-> 这些项目共同反映了哪些用户需求、产品方向、技术选择和生态变化？
+## 带生成功能的项目多了 37 个，为什么占比反而下降？
 
-产品主要支持三类行动：
+打开[生成功能的趋势详情](https://cidinsight.cn/analytics/trends/insight-d122b4094fd193a518ea)，把两段时间新收录的项目总数放在一起看。
 
-- **观察**：快速了解最近新增或发生变化的项目；
-- **探索**：按用户、任务、领域和产品形态寻找可比较案例；
-- **洞察**：从真实项目中识别需求组合、产品模式和值得持续关注的变化。
+| 2026 年 | 带生成功能 | 新收录总数 | 占比 |
+| --- | ---: | ---: | ---: |
+| 3 至 5 月 | 105 | 265 | 39.6% |
+| 6 至 8 月 | 142 | 569 | 25.0% |
 
-### 当前成果
+后面三个月，名录新增的项目总数翻了一倍多。想找同类案例，你有了更多选择。想了解新收录项目的构成，每 100 个项目里带生成功能的却从约 40 个降到了约 25 个。
 
-截至 2026 年 7 月 29 日的已校验发布快照：
+[![查看两期生成功能占比和代表项目，按未取整数据计算下降了 14.7 个百分点](assets/screenshots/generation.png)](https://cidinsight.cn/analytics/trends/insight-d122b4094fd193a518ea)
 
-| 指标 | 当前结果 | 说明 |
-| --- | ---: | --- |
-| 正式项目 | 2,725 | 已规范化并完成项目身份去重 |
-| 开发者 | 1,635 | 已规范化的开发者或团队 |
-| 最近 30 天收录 | 316 | 指上游收录日期，不是项目发布日期 |
-| 正式 Insight | 111（4.1%） | 仅统计通过证据与质量审查的项目分析 |
-| 声明证据覆盖 | 521 / 521（100%） | 每项正式声明均绑定对应证据 |
+还可以用[月度观察](https://cidinsight.cn/analytics/monthly)查哪几个月收录最集中，或从[图表目录](https://cidinsight.cn/analytics/research/charts)按用户、收费方式、技术等主题继续查。引用数字时，记得一起写清比较时段和样本量。
 
-最近完成证据审核的 12 个项目覆盖 7 个主领域，其中 4 个项目以 AI 为核心能力或采用
-Agentic 工作流。历史项目仍在增量研究中；当前结果用于展示已审核样本，不代表完整生态分布。
+## 自动化工具到底替人做了什么？
 
-正式 Insight 会记录实际执行的 Agent、LLM 模型、分析时间和证据来源。旧版 DeepSeek
-分析结果已经作废，不进入当前统计和产品呈现。
+[半年趋势报告](https://cidinsight.cn/reports/macro-report-19f935b5fe30896b7ad4#business)显示，同期新收录项目中，带自动化功能的占比从 16.2% 升到 32.3%。一个产品可以同时提供生成和自动化功能，两类占比的变化不能说明它们在互相取代。
 
-### 产品预览
+[![打开半年趋势报告的业务与商业章节，查看自动化案例、数据依据和其他可能解释](assets/screenshots/automation-report.png)](https://cidinsight.cn/reports/macro-report-19f935b5fe30896b7ad4#business)
 
-#### 首页概览
+拿 8 月收录的 [Vault Keeper](https://cidinsight.cn/projects/project-f04d2a650ce6f500dbc6) 来说，它会定期检查 Obsidian 笔记，把失效链接、孤立笔记和空白页列成报告。**把重复检查交给程序，把如何修改留给使用者。** 如果你正在设计类似工具，可以先找出用户每周都得手动检查一遍的事情。
 
-![CID Insights 首页概览](assets/screenshots/overview.png)
+## 数据从哪里来，结论怎样核对？
 
-#### 项目探索
+感谢 [1c7/chinese-independent-developer](https://github.com/1c7/chinese-independent-developer) 的维护者和贡献者。CID Insights 以这份社区名录为主要资料来源，是独立分析项目，与上游无隶属、授权或官方合作关系。
 
-![按用户、任务、领域和分析状态探索项目](assets/screenshots/projects.png)
+1. **查项目。** 程序整理名录、合并重复记录。AI 结合可获取的官网、文档和代码，分别梳理用户场景、产品机制、商业模式和技术选择。项目详情保留来源、推断与尚未确认的信息。
+2. **看统计。** 程序按统一口径计算数量、占比和跨期差异。图表可以展开查看数据表，也可以查阅[指标定义](https://cidinsight.cn/analytics/research/metric-definitions)。
+3. **读报告。** AI 根据已计算的统计结果解释变化。你可以从[分析报告](https://cidinsight.cn/reports)回到数据、代表项目和其他可能解释，判断结论是否适合自己的问题。
 
-#### 项目详情与证据
+时间按项目进入名录的日期计算，可能晚于产品发布。样本只覆盖公开收录的项目，无法据此估算市场规模、付费意愿或盈利情况。
 
-![查看项目问题、产品机制、事实、推断和模型来源](assets/screenshots/project-detail.png)
-
-### 可信边界
-
-- 重要结论必须能够回到具体项目、公开来源或确定性指标；
-- 已验证事实、代码证据、分析推断和编辑洞察明确区分；
-- 汇总数字说明时间范围、样本量、统计口径和已知限制；
-- 收录日期不等于项目发布日期，收录变化也不等于完整市场变化；
-- 样本不足时保留未知，不生成强趋势结论。
-
-### 仓库边界
-
-本仓库是 CID Insights 的公开成果入口，只用于发布：
-
-- 项目定位与价值说明；
-- 经过筛选的分析结果摘要；
-- Web 产品截图与视觉预览；
-- 后续网站入口和公开更新。
-
-本仓库不包含生产系统代码、Prompt、运行配置、后端实现、原始数据、完整分析结果或可复刻的
-处理流程。公开展示不代表上述资产开放授权；除第三方内容外，本仓库内容保留所有权利。
-
-**CID Insights Web 端即将上线。**
-
----
+**[去项目库搜一件你最近觉得麻烦的事 →](https://cidinsight.cn/projects)**
 
 ## English
 
-Chinese Independent Developer Insights (CID Insights) is a public insight product focused on
-independent developers in China. It transforms publicly available project records into structured,
-evidence-aware, and explorable insights through research-oriented AI analysis, deterministic
-statistics, and data visualization.
+**[Open CID Insights](https://cidinsight.cn/)** · [Projects](https://cidinsight.cn/projects) · [Data and trends](https://cidinsight.cn/analytics) · [Reports](https://cidinsight.cn/reports)
 
-The project helps readers understand:
+Chinese Independent Developer Insights is a Chinese-language research site about products built by independent developers in China. Find tools for a task, compare how they work, and follow a chart back to individual projects and public sources.
 
-- which real-world problems independent developers are addressing;
-- who their products serve and in what contexts they are used;
-- which product mechanisms and technical choices different projects employ;
-- how user needs, product forms, and technology directions are changing;
-- which real projects offer useful lessons for further exploration.
+- **Explore a design decision.** [Search for PDF tools](https://cidinsight.cn/projects?q=PDF) and compare [CrossTool](https://cidinsight.cn/projects/project-972397c06a0d1fbe9201) with [PdfCompare](https://cidinsight.cn/projects/project-57644837e205f70de35d). Both describe local file processing. A seller preparing product images may care about upload time. A contract reviewer may be unable to upload the document at all.
+- **Check a trend.** [Projects with generation features](https://cidinsight.cn/analytics/trends/insight-d122b4094fd193a518ea) rose from 105 of 265 new listings in March–May 2026 to 142 of 569 in June–August. Their share fell from 39.6% to 25.0%. [Read the six-month report](https://cidinsight.cn/reports/macro-report-19f935b5fe30896b7ad4#business) for context and examples.
 
-CID Insights does not predict which products are guaranteed to succeed, nor does it present a
-limited collection as a complete view of the market. Its purpose is to reduce research costs and
-help builders form their own judgments from traceable facts, concrete cases, and explicit
-limitations.
+The September 5, 2026 snapshot covers 2,905 projects and 1,736 developers. Dates track directory entries, which can come after launch. The sample cannot establish market share or profitability. Software computes the statistics. AI assists with project research and interpretation.
 
-It also aims to give a global audience a clearer view of the capabilities, product creativity, and
-long-term aspirations of China's technical builders. These developers do more than write software:
-they identify real needs and independently carry ideas through product design, technical
-implementation, release, and continuous iteration.
+Thanks to the maintainers and contributors of [1c7/chinese-independent-developer](https://github.com/1c7/chinese-independent-developer), our primary source. CID Insights is an independent project with no official affiliation with the directory.
 
-> The underlying project records primarily come from
-> [`1c7/chinese-independent-developer`](https://github.com/1c7/chinese-independent-developer).
-> CID Insights is an independent analysis project and has no affiliation, authorization, official
-> partnership, or brand relationship with the upstream repository.
+---
 
-### Why It Matters
+本仓库展示产品介绍、截图和精选分析，未开放生产代码或完整数据的使用许可。除第三方内容外，保留所有权利。
 
-The upstream project answers:
-
-> What have Chinese independent developers built?
-
-CID Insights goes one step further:
-
-> What do these projects collectively reveal about user needs, product directions, technical
-> choices, and changes in the developer ecosystem?
-
-The product supports three core activities:
-
-- **Observe** — follow newly added or materially changed projects;
-- **Explore** — compare projects by user, job, domain, and product form;
-- **Understand** — identify recurring needs, product patterns, and emerging signals grounded in
-  real projects.
-
-### Current Results
-
-Validated publication snapshot as of July 29, 2026:
-
-| Metric | Current result | Definition |
-| --- | ---: | --- |
-| Canonical projects | 2,725 | Normalized and deduplicated project identities |
-| Developers | 1,635 | Normalized individual developers or teams |
-| Added in the last 30 days | 316 | Upstream collection date, not original release date |
-| Published insights | 111 (4.1%) | Project analyses that passed evidence and quality review |
-| Claim evidence coverage | 521 / 521 (100%) | Every published claim is linked to supporting evidence |
-
-The 12 most recently evidence-reviewed projects span seven primary domains; four use AI as a core
-capability or adopt an agentic workflow. Historical projects are still being researched
-incrementally. These results describe the reviewed sample and should not be interpreted as the
-complete distribution of the ecosystem.
-
-Every published insight records the actual Agent and LLM model used, the analysis time, and its
-evidence sources. Previous DeepSeek-generated conclusions have been retired and are excluded from
-current statistics and product presentation.
-
-### Product Preview
-
-#### Overview
-
-![CID Insights overview](assets/screenshots/overview.png)
-
-#### Project Discovery
-
-![Explore projects by user, job, domain, and analysis status](assets/screenshots/projects.png)
-
-#### Project Detail and Evidence
-
-![Review product problems, mechanisms, facts, inferences, and model provenance](assets/screenshots/project-detail.png)
-
-### Trust and Interpretation
-
-- Important conclusions must trace back to specific projects, public sources, or deterministic
-  metrics.
-- Verified facts, code evidence, reasoned inferences, and editorial interpretations are explicitly
-  distinguished.
-- Aggregate results include their time range, sample size, methodology, and known limitations.
-- Collection date is not release date, and changes in collection volume do not represent the whole
-  market.
-- When evidence is insufficient, the result remains unknown rather than becoming a strong claim.
-
-### Repository Scope
-
-This repository is the public entry point for CID Insights. It publishes only:
-
-- the project's positioning, purpose, and value;
-- selected summaries of reviewed findings;
-- screenshots and visual previews of the Web product;
-- future website links and public updates.
-
-It does not contain production code, prompts, runtime configuration, backend implementation, raw
-data, complete analysis results, or a reproducible production pipeline. Public presentation does
-not grant an open license to those assets. Except for third-party material, all rights are
-reserved.
-
-**CID Insights for the Web is coming soon.**
+This repository shares product previews and selected findings. No license to the production code or full dataset is granted. All rights reserved except for third-party material.
