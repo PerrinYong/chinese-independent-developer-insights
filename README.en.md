@@ -1,57 +1,100 @@
-# Chinese Independent Developer Insights
+<p align="center">
+  <a href="https://cidinsight.cn/en/"><img src="assets/brand/mark.svg" width="62" height="62" alt="CID Insights"></a>
+</p>
 
-[简体中文](./README.md) · **English**
+<h1 align="center">Chinese Independent Developer Insights</h1>
 
-**What are independent developers in China building, who uses it, and what work is left to do?**
+<p align="center">
+  <a href="./README.md">简体中文</a> · <strong>English</strong>
+</p>
 
-CID Insights helps you research a product idea through real examples. Find tools that solve a similar problem, compare how they work and what they charge for, then see how the mix of new projects changes over time.
+**Chinese Independent Developer Insights (CID Insights)** is a public research platform that documents software and services built by independent developers in China. It examines the people these products serve, the problems they address, and the design, engineering and business decisions behind them.
 
-**[Visit site](https://cidinsight.cn/en/)** · [Projects](https://cidinsight.cn/en/projects) · [Data & trends](https://cidinsight.cn/en/analytics) · [Reports](https://cidinsight.cn/en/reports)
+A common classification system allows independent developers and product teams to compare solutions to the same problem and assess trade-offs in scope, features and technology. Periodic statistics and research reports track changes in the mix of product categories, formats and technologies represented in the directory.
 
-[![The English project directory with PDF in the search box and filters for category, audience, product format and technology](assets/screenshots/en/projects.png)](https://cidinsight.cn/en/projects?q=PDF)
+<p align="center">
+  <a href="https://cidinsight.cn/en/"><img src="assets/brand/site.svg" width="174" height="40" alt="CID Insights website"></a>
+</p>
 
-## Which PDF tools compete?
+<p align="center">
+  <a href="https://cidinsight.cn/en/projects">Projects</a> &nbsp;·&nbsp;
+  <a href="https://cidinsight.cn/en/analytics">Data &amp; trends</a> &nbsp;·&nbsp;
+  <a href="https://cidinsight.cn/en/reports">Reports</a>
+</p>
 
-Say you're thinking about building a PDF tool. [Search for PDF](https://cidinsight.cn/en/projects?q=PDF) and narrow the results by audience, task or product format. Take two tools that both handle files in a browser.
+<p align="center">
+  <a href="https://cidinsight.cn/en/projects?q=PDF">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/screenshots/en/projects-dark.png">
+      <img src="assets/screenshots/en/projects.png" alt="The English project directory with PDF in the search box and filters for category, audience, product format and technology" width="100%">
+    </picture>
+  </a>
+</p>
 
-- **[CrossTool](https://cidinsight.cn/en/projects/project-972397c06a0d1fbe9201)** helps a seller turn a batch of product photos into a single PDF to send to a customer.
-- **[PdfCompare](https://cidinsight.cn/en/projects/project-57644837e205f70de35d)** helps a contract reviewer compare two PDFs. It highlights changes in wording and overlays pages to reveal visual differences, down to a stamp that moved.
+## <img src="assets/brand/explore.svg" alt="" width="26" height="26" align="middle"> Project directory and profiles
 
-For the seller, the PDF is the deliverable. For the reviewer, it's the starting point. **To find direct alternatives, compare what people bring to the tool and what they need to leave with.**
+The [project directory](https://cidinsight.cn/en/projects) combines keyword search with filters for product and technical characteristics. Profiles link product needs to implementation choices and cite public sources.
 
-[![PdfCompare’s profile connects the audience and task to local processing, open-source status and the technology stack](assets/screenshots/en/pdfcompare.png)](https://cidinsight.cn/en/projects/project-57644837e205f70de35d)
+- **Product and business analysis** covers the intended audience, use cases, workflows, outcomes and published pricing.
+- **Technical analysis** covers the software stack, runtime environment, data processing, the role of AI and documented implementation constraints.
 
-Suppose you choose contract review. The project profile links to the sources behind its technical claims. You can also [browse local-first web apps](https://cidinsight.cn/en/projects?form=web&delivery=local_first) to see how developers outside the PDF category handle files that users can't upload.
+[PDF tools](https://cidinsight.cn/en/projects?q=PDF) illustrate the distinction between a user task and a technical choice. [CrossTool](https://cidinsight.cn/en/projects/project-972397c06a0d1fbe9201) combines product photos into a PDF. [PdfCompare](https://cidinsight.cn/en/projects/project-57644837e205f70de35d) highlights text changes and overlays pages to identify differences between two PDFs. The tasks differ, but both tools are [local-first web applications](https://cidinsight.cn/en/projects?form=web&delivery=local_first).
 
-That gives you a concrete question for your next customer interview.
+<p align="center">
+  <a href="https://cidinsight.cn/en/projects/project-57644837e205f70de35d">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/screenshots/en/pdfcompare-dark.png">
+      <img src="assets/screenshots/en/pdfcompare.png" alt="PdfCompare’s profile connects the audience and task to local processing, open-source status and the technology stack" width="100%">
+    </picture>
+  </a>
+</p>
 
-> Think of the last contract you couldn't upload to an outside service. How did you check the two versions? What were you most worried you'd miss?
+## <img src="assets/brand/compare.svg" alt="" width="26" height="26" align="middle"> Statistics and research reports
 
-## What can you learn across projects?
+[Data & trends](https://cidinsight.cn/en/analytics) brings together findings from individual projects to show the composition of the directory, relationships between project characteristics and changes over time.
 
-[![The Data and trends page offers six starting points, including monthly listings, feature combinations and technology coverage](assets/screenshots/en/data-and-trends.png)](https://cidinsight.cn/en/analytics)
-
-| Question | Where to look |
+| View | Scope |
 | --- | --- |
-| What else does the same audience need? | Open [Relationships](https://cidinsight.cn/en/analytics/relationships) and compare audiences with tasks. For creators, look beyond generation to editing, review and delivery. |
-| What can an open-source project charge for? | Browse [open-source projects with a commercial offering](https://cidinsight.cn/en/projects?openSource=yes&monetization=commercial). Check what you can run yourself and what costs extra, such as hosting, usage or support. |
-| Is a category becoming more common? | Check [monthly additions](https://cidinsight.cn/en/analytics/monthly), then compare counts and shares in [Trends](https://cidinsight.cn/en/analytics/trends). A category can gain projects and still lose share. |
-| What supports a finding? | Follow examples in a [research report](https://cidinsight.cn/en/reports) back to individual projects. Open [Charts](https://cidinsight.cn/en/analytics/research/charts) to check the sample, time window and underlying figures. |
+| [Charts](https://cidinsight.cn/en/analytics/research/charts) | Distributions by product category, format and technology, with metric definitions, sample sizes and underlying figures. |
+| [Relationships](https://cidinsight.cn/en/analytics/relationships) | Combinations of characteristics within the same projects, such as audience and task, or product category and technology. |
+| [Monthly](https://cidinsight.cn/en/analytics/monthly) and [Trends](https://cidinsight.cn/en/analytics/trends) | Counts and shares of new listings across time periods, distinguishing growth in the directory from changes in its composition. |
+| [Reports](https://cidinsight.cn/en/reports) | Monthly reviews, trend reports and in-depth studies that interpret the figures and identify the projects and evidence behind each finding. |
 
-## How the research works
+<p align="center">
+  <a href="https://cidinsight.cn/en/analytics">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/screenshots/en/data-and-trends-dark.png">
+      <img src="assets/screenshots/en/data-and-trends.png" alt="The Data and trends page offers six starting points, including monthly listings, feature combinations and technology coverage" width="100%">
+    </picture>
+  </a>
+</p>
 
-Most listings come from [1c7/chinese-independent-developer](https://github.com/1c7/chinese-independent-developer). Thanks to its maintainers, contributors and the developers who share their work. CID Insights is an independent research project with no official affiliation with the directory.
+## <img src="assets/brand/research.svg" alt="" width="26" height="26" align="middle"> Sources and methodology
 
-1. **Organize the listings.** Software extracts developer names, descriptions, links, project status and listing dates, standardizes the records and merges duplicates.
-2. **Study each product.** AI helps review product sites, documentation and public code. Profiles connect user needs, workflows and pricing to technical choices, including where processing happens and what role AI plays. The analysis distinguishes documented facts from inferences and flags missing information.
-3. **Compare projects over time.** Software calculates counts, shares and overlaps using consistent definitions. AI helps interpret those results alongside specific projects. You can follow the links back to the public sources.
+The primary source is the [1c7/chinese-independent-developer](https://github.com/1c7/chinese-independent-developer) community directory. CID Insights supplements its listings with product websites, documentation and public code. The project acknowledges the directory’s maintainers, contributors and participating developers. CID Insights conducts its research independently and has no official affiliation with the directory.
 
-**Check the dates and the denominator.** A listing date records when a project entered the directory. It may have launched earlier. Shares describe the projects in the sample. More listings alone cannot establish rising demand, and a published price alone cannot tell you what a product earns.
+1. **Record preparation.** Software extracts developer and project names, descriptions, links, status and listing dates. It standardizes the records and merges duplicate entries.
+2. **Project analysis.** Large language models assist with reviewing public sources and classifying product and technical characteristics. Profiles distinguish direct evidence from inference and retain unknown values where evidence is insufficient.
+3. **Statistical analysis.** Software calculates counts, shares, intersections and changes over time for defined groups of projects. For example, [open-source projects with commercial offerings](https://cidinsight.cn/en/projects?openSource=yes&monetization=commercial) form a group for comparing how developers price similar software.
+4. **Report preparation.** Language models assist with interpreting the computed statistics alongside representative projects. Automated checks verify metric references against the corresponding statistical results.
 
-**[Explore a product idea in the directory →](https://cidinsight.cn/en/projects)**
+**Scope of the findings.** The statistics describe projects in the community directory. Counts and shares alone cannot establish market share, user numbers or revenue.
+
+<details>
+<summary><strong>Dates, denominators and missing information</strong></summary>
+
+- **Dates.** Time periods reflect when projects entered the directory. A product may have launched earlier.
+- **Denominators.** Each chart identifies the sample used for its percentages. Projects can have multiple technology or feature tags, so the corresponding shares can add up to more than 100%.
+- **Unknown values.** Missing source code or pricing information does not establish that a product is closed source or free.
+
+</details>
 
 ---
 
-Built and maintained by [Perrin Yong](https://perrinyong.com/profile/?utm_source=github&utm_medium=referral&utm_campaign=cid_insights&utm_content=readme_profile) · [Blog](https://perrinyong.com/en/?utm_source=github&utm_medium=referral&utm_campaign=cid_insights&utm_content=readme_blog_en) · [GitHub](https://github.com/PerrinYong) · [About CID Insights](https://cidinsight.cn/en/about)
+### Maintenance and repository scope
 
-This repository introduces the website and its research methods. No license to the production code or full dataset is granted. All rights reserved except for third-party material.
+This is the official public repository for CID Insights. It contains the project overview, research methodology and screenshots of the website. The [CID Insights website](https://cidinsight.cn/en/) hosts the project directory, interactive charts and research reports.
+
+CID Insights is built and maintained by [Perrin Yong](https://perrinyong.com/profile/?utm_source=github&utm_medium=referral&utm_campaign=cid_insights&utm_content=readme_profile) · [Blog](https://perrinyong.com/en/?utm_source=github&utm_medium=referral&utm_campaign=cid_insights&utm_content=readme_blog_en) · [GitHub](https://github.com/PerrinYong) · [About CID Insights](https://cidinsight.cn/en/about)
+
+<sub>This repository contains neither the production source code nor the full dataset. No license to either is granted. All rights reserved except for third-party material.</sub>
