@@ -24,10 +24,7 @@
 
 <p align="center">
   <a href="https://cidinsight.cn/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/screenshots/zh/home-dark.png">
-      <img src="assets/screenshots/zh/home.png" alt="CID Insights 首页的项目检索、数据与趋势及分析报告入口" width="100%">
-    </picture>
+    <img src="assets/screenshots/zh/home.png" alt="CID Insights 首页的项目检索、数据与趋势及分析报告入口" width="100%">
   </a>
 </p>
 
@@ -42,10 +39,7 @@
 
 <p align="center">
   <a href="https://cidinsight.cn/projects/project-57644837e205f70de35d">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/screenshots/zh/pdfcompare-dark.png">
-      <img src="assets/screenshots/zh/pdfcompare.png" alt="PdfCompare 项目详情，展示合同核对场景、文字标红与图像叠加的做法，以及技术实现和来源入口" width="100%">
-    </picture>
+    <img src="assets/screenshots/zh/pdfcompare.png" alt="PdfCompare 项目详情，展示合同核对场景、文字标红与图像叠加的做法，以及技术实现和来源入口" width="100%">
   </a>
 </p>
 
@@ -62,10 +56,7 @@
 
 <p align="center">
   <a href="https://cidinsight.cn/analytics">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/screenshots/zh/data-and-trends-dark.png">
-      <img src="assets/screenshots/zh/data-and-trends.png" alt="数据与趋势页面，可进入总体统计、月度观察、趋势分析和关系图谱" width="100%">
-    </picture>
+    <img src="assets/screenshots/zh/data-and-trends.png" alt="数据与趋势页面，可进入总体统计、月度观察、趋势分析和关系图谱" width="100%">
   </a>
 </p>
 

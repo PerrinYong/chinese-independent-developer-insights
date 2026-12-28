@@ -24,10 +24,7 @@ A common classification system allows independent developers and product teams t
 
 <p align="center">
   <a href="https://cidinsight.cn/en/projects?q=PDF">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/screenshots/en/projects-dark.png">
-      <img src="assets/screenshots/en/projects.png" alt="The English project directory with PDF in the search box and filters for category, audience, product format and technology" width="100%">
-    </picture>
+    <img src="assets/screenshots/en/projects.png" alt="The English project directory with PDF in the search box and filters for category, audience, product format and technology" width="100%">
   </a>
 </p>
 
@@ -42,10 +39,7 @@ The [project directory](https://cidinsight.cn/en/projects) combines keyword sear
 
 <p align="center">
   <a href="https://cidinsight.cn/en/projects/project-57644837e205f70de35d">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/screenshots/en/pdfcompare-dark.png">
-      <img src="assets/screenshots/en/pdfcompare.png" alt="PdfCompare’s profile connects the audience and task to local processing, open-source status and the technology stack" width="100%">
-    </picture>
+    <img src="assets/screenshots/en/pdfcompare.png" alt="PdfCompare’s profile connects the audience and task to local processing, open-source status and the technology stack" width="100%">
   </a>
 </p>
 
@@ -62,10 +56,7 @@ The [project directory](https://cidinsight.cn/en/projects) combines keyword sear
 
 <p align="center">
   <a href="https://cidinsight.cn/en/analytics">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/screenshots/en/data-and-trends-dark.png">
-      <img src="assets/screenshots/en/data-and-trends.png" alt="The Data and trends page offers six starting points, including monthly listings, feature combinations and technology coverage" width="100%">
-    </picture>
+    <img src="assets/screenshots/en/data-and-trends.png" alt="The Data and trends page offers six starting points, including monthly listings, feature combinations and technology coverage" width="100%">
   </a>
 </p>
 
