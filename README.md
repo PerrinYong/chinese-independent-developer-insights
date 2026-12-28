@@ -1,111 +1,57 @@
-# [中国独立开发者洞察 · CID Insights](https://cidinsight.cn/)
+# 中国独立开发者洞察
 
-**[打开中文站 → cidinsight.cn](https://cidinsight.cn/)** · **[Open English Edition → cidinsight.cn/en](https://cidinsight.cn/en/)**
+**简体中文** · [English](./README.en.md)
 
-[项目库](https://cidinsight.cn/projects) · [数据与趋势](https://cidinsight.cn/analytics) · [50 张研究图表目录](https://cidinsight.cn/analytics/research/charts) · [分析报告](https://cidinsight.cn/reports) · [English](#english)
+**动手做产品之前，先看看同行解决了什么，又把哪一步留给了用户。**
 
-**把中国独立开发者项目列表，转化为可追踪、可比较、可用于行动的产品与技术洞察。** 在 CID Insights，你可以按目标用户、首要任务、运行方式与技术栈检索中国独立开发者的作品，对比不同产品把问题解决到了哪一步，再从可复算的统计图表与跨期报告里看清趋势与空白。
+CID Insights 是一个面向独立开发者和产品团队的研究网站。这里汇集了中国独立开发者公开分享的作品。你可以按需求找同类产品，比较使用流程、技术选择和收费方式，跟踪不同领域的新动向。
 
-本文与图表采用 **2026 年 12 月 27 日**正式版快照（`data-5967e3a000c356516a17`），涵盖 **2,802 名开发者的 4,806 个公开收录项目**（其中 **4,805 个**完成业务与技术双视角质量核查）。点击任一图表可打开对应线上交互页面，网站持续更新后数字可能变化。
+**[进入网站](https://cidinsight.cn/)** · [项目库](https://cidinsight.cn/projects) · [数据与趋势](https://cidinsight.cn/analytics) · [分析报告](https://cidinsight.cn/reports)
 
----
+[![CID Insights 首页，在搜索框输入 PDF，也可以从同类项目、数据与趋势或分析报告开始探索](assets/screenshots/zh/home.png)](https://cidinsight.cn/)
 
-## 一、全样本基线：45.3% 已确认机制的作品未使用 AI，而 70.0% 的核心 AI 藏在垂直分类里
+## 同样做 PDF，谁才是你的同行？
 
-打开[总体统计总览](https://cidinsight.cn/analytics/overview)，将主领域分布与 AI 在产品中的真实角色并排对照（分母为 4,805 个已分析项目）：
+[在项目库里搜 PDF](https://cidinsight.cn/projects?q=PDF)，可以按目标用户、任务和产品形态缩小范围。试着比较其中两款都在浏览器里处理文件的工具。
 
-[![打开总体统计总览，查看 4,805 个项目的主领域分布与 AI 真实角色](assets/charts/zh/01-landscape-and-ai.png)](https://cidinsight.cn/analytics/overview)
+- 跨境卖家打开 **[CrossTool](https://cidinsight.cn/projects/project-972397c06a0d1fbe9201)**，把一批商品图片合成一份 PDF，准备发给客户。
+- 合同审阅者打开 **[PdfCompare](https://cidinsight.cn/projects/project-57644837e205f70de35d)**，对照两份 PDF，核对条款、金额，甚至印章的位置。
 
-- **确定性软件仍是主力底座**：明确完全未使用 AI 的项目有 **1,604 个（33.4%）**，占公开资料足以确认技术机制样本（3,537 个）的 **45.3%**；AI 作为核心能力的占 **25.2%（1,210 个）**，AI 作辅助功能的占 **11.3%（544 个）**，落地为 Agent 工作流的仅占 **3.7%（179 个）**，另有 1,268 个（26.4%）因公开资料不足保留为待确认。
-- **只搜“AI 工具”会漏掉七成同行**：效率工具（20.0%，961 个）与开发工具（15.3%，734 个）依然位居前二，且近半数明确无 AI；而在全部 1,210 个以 AI 为核心能力的项目里，只有 363 个归在“AI 工具”主类下，**整整 70.0%（847 个）分布在内容创作（374 个）、媒体处理（171 个）等具体业务场景中**。
+**一份 PDF 是卖家的交付成果，却是审阅者的工作起点。** 判断两款产品会不会互相替代，可以先看用户带着什么来、要带着什么走。
 
-## 二、同一个“592”的两种分母：做创作者工具，先问第一稿交出去之后发生了什么
+[![PdfCompare 项目详情，展示合同核对场景、文字标红与图像叠加的做法，以及技术实现和来源入口](assets/screenshots/zh/pdfcompare.png)](https://cidinsight.cn/projects/project-57644837e205f70de35d)
 
-在[目标用户 × 首要任务交叉矩阵](https://cidinsight.cn/analytics/research/charts#chart-matrix-target_user__primary_jtbd)里，“面向内容创作者 × 生成内容”这一格有 **592 个项目**。换一个分母，看到的是两份截然不同的产品立项书：
+如果你想做合同审阅工具，值得留意 PdfCompare 为什么做了两种比对。金额改了，文字标红能让人一眼看见。印章挪了，叠加两页图像更容易发现。
 
-[![查看目标用户与首要任务交叉分析：592 占生成工具 77.4%，占创作者工具 43.6%](assets/charts/zh/02-creator-jtbd-denominators.png)](https://cidinsight.cn/analytics/research/charts#chart-matrix-target_user__primary_jtbd)
+再打开[本地优先的网页工具](https://cidinsight.cn/projects?form=web&delivery=local_first)，看看其他领域的开发者怎样处理用户不愿上传的文件。下一次聊需求时，可以从一份真实的合同问起。
 
-- 在 **765 个**以“生成内容”为首要任务的项目里，这 592 个占 **77.4%**；
-- 但在全部 **1,358 个**面向内容创作者的项目里，这 592 个只占 **43.6%**——其余 **766 个（56.4%）** 集中在交出初稿之后的媒体处理（285 个）、内容编辑（147 个）与改稿核对环节（例如核对配音台本漏录编号的[回棚单](https://cidinsight.cn/projects/project-0bdd0346f0e4b3c08fa7)、比对两版剪辑错位时间戳的改片工具，详见[创作者工具工作流专题报告](https://cidinsight.cn/reports/macro-report-26e58c4aad9d7b863620)）。
+> 上次收到一份不能上传到外部网站的合同，你是怎么核对两个版本的？哪一步最怕漏看？
 
-## 三、入口形态与运行位置分离：67.7% 隐私相关工具走本地优先，四成以上直接跑在网页里
+## 还有哪些做法值得借鉴？
 
-对比[核心功能 × 运行方式热力矩阵](https://cidinsight.cn/analytics/research/charts#chart-matrix-capability__delivery_mode)与产品交付形态分布：
+[![数据与趋势页面，可进入总体统计、月度观察、趋势分析和关系图谱](assets/screenshots/zh/data-and-trends.png)](https://cidinsight.cn/analytics)
 
-[![查看核心功能与运行方式交叉热力图及网页端与本地优先重叠比例](assets/charts/zh/03-privacy-local-first-matrix.png)](https://cidinsight.cn/analytics/research/charts#chart-matrix-capability__delivery_mode)
+| 研究问题 | 可以从这里开始 |
+| --- | --- |
+| 同一群用户还有哪些事要做？ | 在[关系图谱](https://cidinsight.cn/analytics/relationships)里交叉查看目标用户和任务，再找具体案例。比如创作者除了生成内容，还要编辑、校对和交付。 |
+| 开源项目靠什么收费？ | 筛选[有商业化记录的开源项目](https://cidinsight.cn/projects?openSource=yes&monetization=commercial)，核对哪些功能可以自己部署，托管、用量或服务如何收费。 |
+| 最近某类工具变多了吗？ | 从[月度观察](https://cidinsight.cn/analytics/monthly)查看新增项目，再用[趋势分析](https://cidinsight.cn/analytics/trends)对比不同时期的数量和占比。一类工具可能数量增加，占比却下降。 |
+| 一篇报告的结论依据是什么？ | 在[分析报告](https://cidinsight.cn/reports)里找代表项目，回到[图表目录](https://cidinsight.cn/analytics/research/charts)查看统计范围、样本量和明细。 |
 
-- **542 个**带隐私保护能力的项目中有 **367 个（67.7%）** 采用本地优先处理（全库本地优先基线 `24.2%` 的 **2.80 倍**），而 **1,393 个**带内容生成能力的项目中有 **796 个（57.1%）** 依赖云端算力。
-- 全库 **66.1%（3,178 个）** 提供网页端；在 **1,162 个**本地优先项目中，有 **490 个（42.2%）** 同时提供网页端。面对合同比对、财务对账等敏感文件，“网页零安装入口 + 浏览器本地计算”能同时兼顾低试用阻力与数据不出本机（注：项目主页自述不上传文件无法替代独立代码与安全审计）。
+## 从公开资料到分析报告
 
-## 四、跨季变化与下游移交：开发工具数量未减，聚合子类出现“日报 vs API”分化
+项目线索主要来自 [1c7/chinese-independent-developer](https://github.com/1c7/chinese-independent-developer)。感谢名录维护者、贡献者和分享作品的开发者。CID Insights 独立开展研究，与上游名录没有隶属或官方合作关系。
 
-打开[经验证的变化信号](https://cidinsight.cn/analytics/research/charts#chart-validated-signals)与[内容创作趋势报告](https://cidinsight.cn/reports/macro-report-1547e1091275e49470d6)，对比 2026 年 6–8 月（`n = 570`）与 9–11 月（`n = 1,077`）两个完整季度的新收录项目：
+1. **整理名录。** 程序提取开发者、项目简介、链接、状态和收录日期，统一格式并合并重复记录。
+2. **研究每个项目。** AI 辅助阅读项目介绍、官网、文档和公开代码。产品分析关注谁在用、怎么用、哪些功能收费。技术分析关注在哪里运行、用了哪些技术、AI 在哪一步发挥作用。分析区分公开事实和推断，资料不足的地方保留为未知。
+3. **比较一组项目。** 程序按统一口径计算数量、占比和不同特征的交集，再比较各期新收录的项目。AI 结合这些统计结果和代表案例解释变化，读者可以沿着项目链接核对原始资料。
 
-[![查看 2026 年跨季主领域变化信号（95% 置信区间）与聚合工具 API 暴露率对比](assets/charts/zh/04-cohort-shifts-and-handoff.png)](https://cidinsight.cn/analytics/research/charts#chart-validated-signals)
+**读图时，先看时间和分母。** 收录日期记录项目何时进入社区名录，可能晚于上线日期。图表中的占比只描述收录样本。项目变多，不能直接推断用户需求增长。公开的收费方案也无法说明实际收入。
 
-- 开发工具占比虽下降 **10.72 个百分点**（`23.16% → 12.44%`），但绝对数量从 **132 个微增至 134 个**，占比回落源于同期内容创作（`55 → 213`，`+10.13 pp`）与媒体处理（`38 → 140`，`+6.31 pp`）扩充了总分母。
-- 在 9–11 月同样带“信息聚合”标签的两组相近样本里，**52 个开发工具中有 28 个（53.8%）提供 API**，而 **56 个效率工具中仅 4 个（7.1%）提供 API**——明天早上读取结果的是人还是脚本，直接决定了第一版交付界面。
-
-## 五、保留图上容易被删掉的“未知行”：20.9% 还是 83.3% 开源？
-
-查阅[开源情况与已确认技术栈图表](https://cidinsight.cn/analytics/research/charts#chart-snapshot-open_source)：
-
-[![查看开源比例两种分母（20.9% vs 83.3%）与已确认高频技术栈](assets/charts/zh/05-missing-rows-and-stack.png)](https://cidinsight.cn/analytics/research/charts#chart-snapshot-open_source)
-
-- 明确找到开源证据的 **1,006 个**项目除以全量 4,805 项为 **20.9%**；若剔除 **3,597 个（74.9%）** 公开资料不足的项目、仅除以有明确记录的 1,208 项则高达 **83.3%**。因为开源项目天然在首页展示代码仓，静默剔除未知行会严重高估整体开源率与特定开源技术栈的市场占比。
-
-## 数据从哪里来，结论怎样核对？
-
-感谢 [1c7/chinese-independent-developer](https://github.com/1c7/chinese-independent-developer) 的维护者和贡献者。CID Insights 以这份社区公开名录为主要资料来源，是独立研究与分析项目，与上游无隶属、授权或官方合作关系。
-
-1. **单项目双视角研究**：程序清洗名录并合并重复记录；研究型 Agent 核查官网、文档和代码仓，分别拆解业务问题（用户、场景、机制、收费）与技术实现（运行方式、AI 角色、已确认技术栈），区分公开事实、合理推断与 `unknown` 未知项（如 [Magpie Insights](https://cidinsight.cn/projects/project-1e20ed78942043718789)、[榫卯](https://cidinsight.cn/projects/project-0d87980994c148308f7c)）。
-2. **确定性程序统计**：所有数量、占比、集合交集与 95% 置信区间均由 Python 程序按统一分母计算，每张图均可展开数据表或对照[指标定义](https://cidinsight.cn/analytics/research/metric-definitions)。
-3. **可回溯宏观报告**：从[分析报告](https://cidinsight.cn/reports)（含[效率需求变化](https://cidinsight.cn/reports/macro-report-d23b16cdc783704769aa)与 [2026 年 11 月月报](https://cidinsight.cn/reports/macro-report-5515b7e0871d6f5eac56)）可随时退回底层统计表与代表项目核对。时间按进入名录日期统计（可能晚于产品发布），公开收录占比不能直接推导市场规模或盈利情况。
-
-**[去项目库按场景、任务与技术栈检索同类案例 →](https://cidinsight.cn/projects)**
+**[去项目库，搜一个你正在考虑的方向 →](https://cidinsight.cn/projects)**
 
 ---
 
-## English
+由 [石心（Perrin Yong）](https://perrinyong.com/profile/?utm_source=github&utm_medium=referral&utm_campaign=cid_insights&utm_content=readme_profile) 独立开发与维护 · [石心的博客](https://perrinyong.com/?utm_source=github&utm_medium=referral&utm_campaign=cid_insights&utm_content=readme_blog) · [GitHub](https://github.com/PerrinYong) · [关于本站](https://cidinsight.cn/about)
 
-**[Open CID Insights (English) → cidinsight.cn/en](https://cidinsight.cn/en/)** · [Project Explorer](https://cidinsight.cn/en/projects) · [Analytics Overview](https://cidinsight.cn/en/analytics/overview) · [50 Research Charts](https://cidinsight.cn/en/analytics/research/charts) · [Reports](https://cidinsight.cn/en/reports)
-
-**Turn public Chinese indie developer projects into structured, explorable and actionable product and technology insights.** CID Insights organizes public software projects built by independent developers in China across both a product lens and an engineering lens, pairing searchable case profiles with 50 deterministic statistical charts and cohort reports.
-
-The **December 27, 2026** production release (`data-5967e3a000c356516a17`) covers **4,806 public listings across 2,802 developers**, with **4,805 projects** passing dual-perspective quality review:
-
-1. **45.3% of confirmed stacks use zero AI, while 70.0% of core-AI tools live outside “AI Tools”**
-   [![Open English Analytics Overview: Primary Domains & Actual Role of AI across 4,805 projects](assets/charts/en/01-landscape-and-ai.png)](https://cidinsight.cn/en/analytics/overview)
-   Across all 4,805 analyzed listings, **33.4% (1,604)** use zero AI (**45.3%** of the 3,537 projects with confirmed mechanisms), **25.2% (1,210)** use AI as a core capability, **11.3% (544)** use AI as an assistive feature, and only **3.7% (179)** implement agentic workflows (`1,268` unconfirmed). Out of 1,210 core-AI projects, **70.0% (847)** sit inside vertical categories like content creation (374) and media processing (171) rather than standalone “AI tools.”
-
-2. **One cell (`592`), two denominators: 56.4% of creator tools solve post-first-draft friction**
-   [![Open Target User x Primary Job-to-be-Done Matrix](assets/charts/en/02-creator-jtbd-denominators.png)](https://cidinsight.cn/en/analytics/research/charts#chart-matrix-target_user__primary_jtbd)
-   Tools generating content for creators (`592`) account for **77.4%** of all 765 content-generation projects, yet only **43.6%** of all 1,358 creator tools—leaving **766 projects (56.4%)** focused on media processing (285), editing (147), cut-to-cut timestamp diffing and studio script checks such as [Huipengdan (回棚单)](https://cidinsight.cn/en/projects/project-0bdd0346f0e4b3c08fa7).
-
-3. **Web entry ≠ cloud upload: 67.7% of privacy utilities run local-first, and 42.2% of local-first tools ship on the Web**
-   [![Open Core Capability x Runtime Environment Heatmap](assets/charts/en/03-privacy-local-first-matrix.png)](https://cidinsight.cn/en/analytics/research/charts#chart-matrix-capability__delivery_mode)
-   **67.7% (367 / 542)** of privacy-focused tools run local-first (**2.80×** the 24.2% catalog baseline), whereas **57.1% (796 / 1,393)** of generation tools rely on cloud compute. Across 1,162 local-first tools, **490 (42.2%)** ship with a web interface, pairing zero-install URLs with in-browser execution.
-
-4. **Cohort shifts & downstream handoffs: digest vs. API**
-   [![Open Validated Cohort Shifts (95% CI) and Aggregation API Handoffs](assets/charts/en/04-cohort-shifts-and-handoff.png)](https://cidinsight.cn/en/analytics/research/charts#chart-validated-signals)
-   From Jun–Aug (`n = 570`) to Sep–Nov 2026 (`n = 1,077`), developer tools fell 10.72 percentage points in share (`23.16% → 12.44%`) even as raw volume ticked up (`132 → 134`). Inside Sep–Nov multi-source aggregation cohorts, **28 of 52 (53.8%)** developer tools expose an API versus **4 of 56 (7.1%)** productivity tools.
-
-5. **Keeping the missing row visible: 20.9% vs. 83.3% open source**
-   [![Open Open-Source Denominators and Verified Tech Stack Signals](assets/charts/en/05-missing-rows-and-stack.png)](https://cidinsight.cn/en/analytics/research/charts#chart-snapshot-open_source)
-   Confirmed open-source projects (`1,006`, e.g. [Magpie Insights](https://cidinsight.cn/en/projects/project-1e20ed78942043718789) and [Sunmao / 榫卯](https://cidinsight.cn/en/projects/project-0d87980994c148308f7c)) represent **20.9%** of all 4,805 analyzed projects, but jump to **83.3%** if you silently drop the `3,597` unconfirmed listings.
-
-Dates track public directory entry in Beijing time, which can lag initial launch. Directory shares cannot establish market share or revenue. Deterministic Python computes all statistics; research agents assist with case analysis and report interpretation.
-
-Thanks to the maintainers and contributors of [1c7/chinese-independent-developer](https://github.com/1c7/chinese-independent-developer), our primary source. CID Insights is an independent research project with no official affiliation with the upstream directory.
-
-## 关于维护者 · Maintainer
-
-CID Insights 由[石心（Perrin Yong）](https://perrinyong.com/profile/?utm_source=github&utm_medium=referral&utm_campaign=cid_insights&utm_content=readme_profile)独立开发和维护。我在博客里分享跨平台软件开发、开发者工具和 AI Agent 系统的实践。
-
-[石心的博客](https://perrinyong.com/?utm_source=github&utm_medium=referral&utm_campaign=cid_insights&utm_content=readme_blog) · [English blog](https://perrinyong.com/en/?utm_source=github&utm_medium=referral&utm_campaign=cid_insights&utm_content=readme_blog_en) · [GitHub @PerrinYong](https://github.com/PerrinYong)
-
----
-
-本仓库展示产品介绍、精选统计图表与研究发现摘要，未开放生产代码或完整数据的使用许可。除第三方内容外，保留所有权利。
-
-This repository shares product previews, selected charts and research findings. No license to the production code or full dataset is granted. All rights reserved except for third-party material.
+本仓库用于介绍网站及其研究方法，未开放生产代码或完整数据的使用许可。除第三方内容外，保留所有权利。
