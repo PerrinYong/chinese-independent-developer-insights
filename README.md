@@ -86,6 +86,6 @@
 
 本仓库为 CID Insights 的官方公开仓库，提供项目介绍、研究方法说明和网站界面截图。项目资料、交互式图表和研究报告持续更新于 [cidinsight.cn](https://cidinsight.cn/)。
 
-CID Insights 由 [石心（Perrin Yong）](https://perrinyong.com/profile/?utm_source=github&utm_medium=referral&utm_campaign=cid_insights&utm_content=readme_profile) 独立开发与维护 · [石心的博客](https://perrinyong.com/?utm_source=github&utm_medium=referral&utm_campaign=cid_insights&utm_content=readme_blog) · [GitHub](https://github.com/PerrinYong) · [关于本站](https://cidinsight.cn/about)
+CID Insights 由 [石心（Perrin Yong）](https://perrinyong.com/profile/?utm_source=github&utm_medium=referral&utm_campaign=cid_insights&utm_content=readme_profile) 独立开发与维护 · [石心的博客](https://perrinyong.com/?utm_source=github&utm_medium=referral&utm_campaign=cid_insights&utm_content=readme_blog) · [研究长文](https://perrinyong.com/notes/inside-4805-chinese-indie-developer-projects/?utm_source=github&utm_medium=referral&utm_campaign=cid_insights&utm_content=readme_essay) · [GitHub](https://github.com/PerrinYong) · [关于本站](https://cidinsight.cn/about)
 
 <sub>本仓库不包含生产系统源代码或完整数据集，也未授予其使用许可。除第三方内容外，保留所有权利。</sub>

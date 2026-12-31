@@ -86,6 +86,6 @@ The primary source is the [1c7/chinese-independent-developer](https://github.com
 
 This is the official public repository for CID Insights. It contains the project overview, research methodology and screenshots of the website. The [CID Insights website](https://cidinsight.cn/en/) hosts the project directory, interactive charts and research reports.
 
-CID Insights is built and maintained by [Perrin Yong](https://perrinyong.com/profile/?utm_source=github&utm_medium=referral&utm_campaign=cid_insights&utm_content=readme_profile) · [Blog](https://perrinyong.com/en/?utm_source=github&utm_medium=referral&utm_campaign=cid_insights&utm_content=readme_blog_en) · [GitHub](https://github.com/PerrinYong) · [About CID Insights](https://cidinsight.cn/en/about)
+CID Insights is built and maintained by [Perrin Yong](https://perrinyong.com/profile/?utm_source=github&utm_medium=referral&utm_campaign=cid_insights&utm_content=readme_profile) · [Blog](https://perrinyong.com/en/?utm_source=github&utm_medium=referral&utm_campaign=cid_insights&utm_content=readme_blog_en) · [Research Essay](https://perrinyong.com/en/notes/inside-4805-chinese-indie-developer-projects/?utm_source=github&utm_medium=referral&utm_campaign=cid_insights&utm_content=readme_essay_en) · [GitHub](https://github.com/PerrinYong) · [About CID Insights](https://cidinsight.cn/en/about)
 
 <sub>This repository contains neither the production source code nor the full dataset. No license to either is granted. All rights reserved except for third-party material.</sub>
